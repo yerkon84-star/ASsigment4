@@ -1,0 +1,35 @@
+TASK 1 – Depth First Search
+
+Graph adjacency list:
+
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+Source vertex: A
+
+DFS Traversal Order:
+A → C → B → E → G → F → D
+
+Detailed DFS Trace:
+
+1. Start at A
+2. Visit C from A
+3. Visit B from C
+4. Visit E from B
+5. Visit G from E
+6. Visit F from G
+7. Backtrack to G
+8. Backtrack to E
+9. Backtrack to B
+10. Backtrack to C
+11. Visit D from C
+12. Backtrack to C
+13. Backtrack to A
+
+Final DFS Order:
+A C B E G F D

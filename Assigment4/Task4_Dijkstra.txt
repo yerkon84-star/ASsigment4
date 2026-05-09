@@ -1,0 +1,17 @@
+TASK 4 – Shortest Path
+
+Using Dijkstra’s shortest-path algorithm:
+
+Shortest path from Edinburgh to Dundee:
+
+Edinburgh → Perth → Dundee
+
+Explanation:
+1. Start from Edinburgh
+2. Compare all neighboring distances
+3. Select the smallest temporary distance
+4. Continue updating shortest distances
+5. The minimum-cost route reaches Dundee through Perth
+
+Final shortest path:
+Edinburgh → Perth → Dundee

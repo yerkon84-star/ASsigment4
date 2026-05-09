@@ -1,0 +1,32 @@
+TASK 2 – Breadth First Search
+
+Graph adjacency list:
+
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+Source vertex: A
+
+BFS Traversal Order:
+A → C → B → D → E → G → F
+
+Detailed BFS Trace:
+
+1. Start at A
+2. Enqueue neighbors: C, B, D
+3. Visit C
+4. Visit B
+5. Enqueue E and G
+6. Visit D
+7. Visit E
+8. Enqueue F
+9. Visit G
+10. Visit F
+
+Final BFS Order:
+A C B D E G F
